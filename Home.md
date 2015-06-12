@@ -14,33 +14,49 @@ The instructions given below refer to Andy’s and so it is best to look at both
 ## Parts
 
 ### General Printed Parts
-
-* ![4 X printed legs for the case.](https://github.com/eranr/rafi/blob/master/general_parts/Leg.png)
+![4 X printed legs for the case.](https://github.com/eranr/rafi/blob/master/general_parts/Leg.png)
 4 X printed legs for the case.
-* ![Top switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/general_parts/Switch%20Mount%20Top.png)
-
-* ![Bottom switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/general_parts/Switch%20Mount%20Bottom.png)
+![Top switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/general_parts/Switch%20Mount%20Top.png)
+Top switch mount. 6 of each.
+![Bottom switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/general_parts/Switch%20Mount%20Bottom.png)
+Bottom switch mount. 6 of each.
 
 ### X-Axis Parts
-* ![Main beam left part] (https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Left.png)
-* ![Main beam center part](https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Center.png)
-* ![Main beam right part](https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Right.png)
-* ![X Motor holder](https://github.com/eranr/rafi/blob/master/X-Axis/X%20Motor%20Holder.png)
-* ![X Rod end](https://github.com/eranr/rafi/blob/master/X-Axis/X%20Rod%20End.png)
- 
+![Main beam left part] (https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Left.png)
+Main beam left part
+![Main beam center part](https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Center.png)
+Main beam center part
+![Main beam right part](https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Right.png)
+Main beam right part
+![X Motor holder](https://github.com/eranr/rafi/blob/master/X-Axis/X%20Motor%20Holder.png)
+X Motor holder
+![X Rod end](https://github.com/eranr/rafi/blob/master/X-Axis/X%20Rod%20End.png)
+X Rod end
+
 ### Y-Axis Parts
-* ![Y ACME flange mount](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Acme%20Flange%20Mount.png)
-* ![Y motor holder](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Motor%20Holder.png)
-* ![Y motor support](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Motor%20Support.png)
-* ![Y rod end](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Rod%20End.png)
- 
+![Y ACME flange mount](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Acme%20Flange%20Mount.png)
+Y ACME flange mount
+![Y motor holder](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Motor%20Holder.png)
+Y motor holder
+![Y motor support](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Motor%20Support.png)
+Y motor support
+![Y rod end](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Rod%20End.png)
+Y rod end 
+
 ### Z-Axis Parts
-* ![Z motor holder](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Motor%20Holder.png)
-* ![Z bracket](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Bracket.png)
-* ![Z lifting arm male](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Lifting%20Arm%20Male.png)
-* ![Z lifting arm female](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Lifting%20Arm%20Female.png)
-* ![Z plate holder](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Plate%20Holder.png)
+![Z motor holder](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Motor%20Holder.png)
+Z motor holder
+![Z bracket](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Bracket.png)
+Z bracket
+![Z lifting arm male](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Lifting%20Arm%20Male.png)
+Z lifting arm male
+![Z lifting arm female](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Lifting%20Arm%20Female.png)
+Z lifting arm female
+![Z plate holder](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Plate%20Holder.png)
+Z plate holder
  
 ### Laser Module and Iris Parts
-* ![Laser module holder](https://github.com/eranr/rafi/blob/master/Laser-Module/Laser%20Module%20Holder.png) 
-* ![Iris holding ring](https://github.com/eranr/rafi/blob/master/Laser-Module/Iris%20Holding%20Ring.png)
+![Laser module holder](https://github.com/eranr/rafi/blob/master/Laser-Module/Laser%20Module%20Holder.png) 
+Laser module holder
+![Iris holding ring](https://github.com/eranr/rafi/blob/master/Laser-Module/Iris%20Holding%20Ring.png)
+Iris holding ring
