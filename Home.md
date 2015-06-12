@@ -23,9 +23,8 @@ The instructions given below refer to Andy’s and so it is best to look at both
 * ![Main beam left part] (https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Left.png)
 * ![Main beam center part](https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Center.png)
 * ![Main beam right part](https://github.com/eranr/rafi/blob/master/X-Axis/Main%20Beam%20Right.png)
-   
-* ![X Motor holder](https://github.com/github/eranr/rafi/blob/master/X-Axis/X%20Motor%20Holder.png)
-* ![X Rod end](https://github.com/github/eranr/rafi/blob/master/X-Axis/X%20Rod%20End.png)
+* ![X Motor holder](https://github.com/eranr/rafi/blob/master/X-Axis/X%20Motor%20Holder.png)
+* ![X Rod end](https://github.com/eranr/rafi/blob/master/X-Axis/X%20Rod%20End.png)
  
 ### Y-Axis Parts
 * ![Y ACME flange mount](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Acme%20Flange%20Mount.png)
