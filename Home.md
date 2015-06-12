@@ -129,7 +129,8 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
 ![Z Motor Holder](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-MotorHolder.jpg.JPG)
  1. Mark 4 holes for M6 screws to attach the motor holder to the box floor.
  1. Attach the motor holder to the floor loosly with 2 M6 screws and washers on one of the diagonals as seen in the above picture.
-1.Assembling the Box, making sure there are 90 degrees between the case floor and the rear wall of the case.  See below figures.
+
+1. Assembling the Box, making sure there are 90 degrees between the case floor and the rear wall of the case.  See below figures.
  1. Start by attaching the feet to the floor.
  1. Attach the rear wall to the floor using four 4X50 screws.
  1. Attach the left and right walls to the floor, again using four 4X50 screws.
@@ -137,7 +138,7 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
   1. Screw one screw in the left wall and another in the right wall so that they just appear through the walls (e.g. screw them as deep as the wall width plus 1 mm)
   1. Use a square to adjust the exact point where the screw will get into the rear wall keeping a right angle between the wall and the floor. Start with one side and follow the same procedure on the other.
   1. Add 3-4 screws in each side.
-![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png)
+![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png =50X50)
 
 
 1. Mark the holes for the rail. Place the case on the rear wall. Assemble the z-Axis as follows:
