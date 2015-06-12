@@ -65,7 +65,7 @@ Iris holding ring
 
 ## Y Axis
 See
-![](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Y-Axis.jpg.JPG)
+![Y-Axis](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Y-Axis.jpg.JPG)
 
 1. Start with making the two holes in the case top as shown in Andy’s instructions here: http://cdn.instructables.com/FZ6/IP6O/GUVTQY2J/FZ6IP6OGUVTQY2J.LARGE.jpg
 1. Attach A stepper motor to the "Y Motor Holder" using 4XM3 screws and washers. I used a 15mm screws with the printed motor mount.
