@@ -139,7 +139,7 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
   1. Use a square to adjust the exact point where the screw will get into the rear wall keeping a right angle between the wall and the floor. Start with one side and follow the same procedure on the other.
   1. Add 3-4 screws in each side.
 ![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png =50X50)
-
+<img src="https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png" alt="Box Assembly 1" style="width:50;height:50">
 
 1. Mark the holes for the rail. Place the case on the rear wall. Assemble the z-Axis as follows:
  1. Attach the flange to the ACME threaded rod mount in the Z-Bracket using 4X M3 screws. See picture Z-BracketAttachement.jpg
