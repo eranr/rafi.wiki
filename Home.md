@@ -99,51 +99,55 @@ The pictures below show the disassembled and assembled laser module holder.
 1. Attach the third rail to the main beam as shown in the picture below using 4X M3 screws nuts and washers. The picture shows the two outer M3 holes free. The original intention was to leave those free for later to the end switch holders. Experience shows, however, that it is better not to screw the end switch at all. More on this below. Bottom line, use 4 screws at this point.
 ![X Axis Rail](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisRail.jpg.JPG)
 
-2. Re-attach the main beam to the flanges as you did in the previous step. Only this time leave two of the M5 holes free as shown in the picture  below 
+1. Re-attach the main beam to the flanges as you did in the previous step. Only this time leave two of the M5 holes free as shown in the picture  below 
 ![X Axis Beam Attached](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisBeamAttached.jpg.JPG)
 
-3. Attach the printed “X Motor Holder” to the left part of the main beam using 4 X M5 screws. Note that the two inner screws will go through one of the Y-Axis bearing block and so they do not require nuts and washers. The two outer screws are attached to the printed part only. See below picture
+1. Attach the printed “X Motor Holder” to the left part of the main beam using 4 X M5 screws. Note that the two inner screws will go through one of the Y-Axis bearing block and so they do not require nuts and washers. The two outer screws are attached to the printed part only. See below picture
 ![X Motor Holder](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-MotorHolder.jpg.JPG)
 
-4. Attach the X motor (with the coupler on) to its holder using 4X M3 screws and washers. See above picture. 
-5. Slide a 2 bolt flange bearing block through the rail.
-6. Place two bottom pieces of end stop switches as shown below. Again, I advise against screwing them to the rail (as opposed to what the picture shows).
+1. Attach the X motor (with the coupler on) to its holder using 4X M3 screws and washers. See above picture. 
+1. Slide a 2 bolt flange bearing block through the rail.
+1. Place two bottom pieces of end stop switches as shown below. Again, I advise against screwing them to the rail (as opposed to what the picture shows).
 ![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisEndStops.jpg.JPG)
 
-7.Attach the printed “X Rod End” to the right part of the main beam using 2X M4 screws. There are two holes made in the part for the screwdriver to get to the M4 holes at the bottom of the part.
-8. Attach the laser module holder using 2X M5 screws. See below pictures
+1.Attach the printed “X Rod End” to the right part of the main beam using 2X M4 screws. There are two holes made in the part for the screwdriver to get to the M4 holes at the bottom of the part.
+1. Attach the laser module holder using 2X M5 screws. See below pictures
 ![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserModuleAttachmentSide.jpg.JPG)
 ![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserModuleAttachmentTop.jpg.JPG)
 
-9. Put the switches and switches top mounts as described above.
-10. Slide the two smooth rods through their designated holes in the “X Rod End” part, through the linear bearings all the way to the “X Motor Holder”. Make sure the laser module slides smoothly all the way on both directions.
-11. Put the Acme threaded rod through the square nut and screw it all the way into the coupler. Gently strengthen the set screws of the coupler. See below picture:
+1. Put the switches and switches top mounts as described above.
+1. Slide the two smooth rods through their designated holes in the “X Rod End” part, through the linear bearings all the way to the “X Motor Holder”. Make sure the laser module slides smoothly all the way on both directions.
+1. Put the Acme threaded rod through the square nut and screw it all the way into the coupler. Gently strengthen the set screws of the coupler. See below picture:
 ![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisRods.jpg.JPG)
 
 ## Z Axis and Case Assembly
 I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep the threaded rod parallel to and aligned with the rail attached to the rear part of the case. In the below I will refer to the case as having left, right, and rear 'walls' as well as a floor. The rear wall is where the z-axis rail is attached.
+
 1. The motor hole in the case floor:
- a. Attach the Z-motor to the printed Z-Motor Holder using 4XM3 washers and screws. Note that the Z-Motor Holder has 4 elliptic holes to attach it to the bottom of the case. These allow some freedom in the final placement of the motor shaft/ACME rod with respect to the rail that is to be attached to the case rear 'wall'
-b.	Make a square hole slightly larger than the motor dimensions (e.g. 50X50 mm) in the case floor. The hole should be positioned so that when placing the motor holder with the motor attached through the hole, the motor holder aligns with the floor edge, and the elliptic holes allow movement back and forth with respect to the rear wall. In the other dimension the hole should be centered. Picture Z-MotorHolder.jpg show the attached holder in this position after the floor is attached to the rear wall. 
-c.	Mark 4 holes for M6 screws to attach the motor holder to the box floor.
-d.	Attach the motor holder to the floor loosly with 2 M6 screws and washers on one of the diagonals as seen in picture Z-MotorHolder.jpg
-2.	Assembling the Box, making sure there are 90 degrees between the case floor and the rear wall of the case.  See below figure.
-a.	Start by attaching the feet to the floor.
-b.	Attach the rear wall to the floor using four 4X50 screws.
-c.	Attach the left and right walls to the floor, again using four 4X50 screws.
-d.	Now, attach the left and right walls to the rear wall making sure that there is a right angle between the floor and rear walls. I used the following procedure:
-i.	Screw one screw in the left wall and another in the right wall so that they just appear through the walls (e.g. screw them as deep as the wall width plus 1 mm)
-ii.	Use a square to adjust the exact point where the screw will get into the rear wall keeping a right angle between the wall and the floor. Start with one side and follow the same procedure on the other.
-iii.	Add 3-4 screws in each side.
- 
-3.	Mark the holes for the rail. Place the case on the rear wall. Assemble the z-Axis as follows:
-a.	Attach the flange to the ACME threaded rod mount in the Z-Bracket using 4X M3 screws. See picture Z-BracketAttachement.jpg
-b.	Use 2X25mm M5 screws and washers to attach the Z-Bracket to the 15mm Bearing Block, 2 Bolt Flange.
-c.	Slide the 15mm Bearing Block on the Rail
-d.	Slide the motor shaft to the coupler and strengthen the coupler’s screws. Picture Z-AxisAssembled.jpg shows the assembled motor, rod and Z-bracket with the rail already attached to the floor.
-e.	Hold the rail with one hand while turning the motor shaft so that the Z-bracket will move back and forth. Adjust the rail placement so that the Z-bracket will move freely all the way. Once you are happy with the placement mark the 4XM3 holes for the rail.
-f.	Note: The rail 'begins' 40mm from the motor holder. The exact distance is not crucial (See below the Z-Axis arm assembly).
-4.	Attaching the Rail:
+ 1. Attach the Z-motor to the printed Z-Motor Holder using 4XM3 washers and screws. Note that the Z-Motor Holder has 4 elliptic holes to attach it to the bottom of the case. These allow some freedom in the final placement of the motor shaft/ACME rod with respect to the rail that is to be attached to the case rear 'wall'
+ 1. Make a square hole slightly larger than the motor dimensions (e.g. 50X50 mm) in the case floor. The hole should be positioned so that when placing the motor holder with the motor attached through the hole, the motor holder aligns with the floor edge, and the elliptic holes allow movement back and forth with respect to the rear wall. In the other dimension the hole should be centered. The Picture below shows the attached holder in this position after the floor is attached to the rear wall.
+![Z Motor Holder](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-MotorHolder.jpg.JPG)
+ 1. Mark 4 holes for M6 screws to attach the motor holder to the box floor.
+ 1. Attach the motor holder to the floor loosly with 2 M6 screws and washers on one of the diagonals as seen in the above picture.
+1.Assembling the Box, making sure there are 90 degrees between the case floor and the rear wall of the case.  See below figures.
+ 1. Start by attaching the feet to the floor.
+ 1. Attach the rear wall to the floor using four 4X50 screws.
+ 1. Attach the left and right walls to the floor, again using four 4X50 screws.
+ 1. Now, attach the left and right walls to the rear wall making sure that there is a right angle between the floor and rear walls. I used the following procedure:
+  1. Screw one screw in the left wall and another in the right wall so that they just appear through the walls (e.g. screw them as deep as the wall width plus 1 mm)
+  1. Use a square to adjust the exact point where the screw will get into the rear wall keeping a right angle between the wall and the floor. Start with one side and follow the same procedure on the other.
+  1. Add 3-4 screws in each side.
+![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png)
+
+
+1. Mark the holes for the rail. Place the case on the rear wall. Assemble the z-Axis as follows:
+ 1. Attach the flange to the ACME threaded rod mount in the Z-Bracket using 4X M3 screws. See picture Z-BracketAttachement.jpg
+ 1. Use 2X25mm M5 screws and washers to attach the Z-Bracket to the 15mm Bearing Block, 2 Bolt Flange.
+ 1. Slide the 15mm Bearing Block on the Rail
+ 1. Slide the motor shaft to the coupler and strengthen the coupler’s screws. Picture Z-AxisAssembled.jpg shows the assembled motor, rod and Z-bracket with the rail already attached to the floor.
+ 1. Hold the rail with one hand while turning the motor shaft so that the Z-bracket will move back and forth. Adjust the rail placement so that the Z-bracket will move freely all the way. Once you are happy with the placement mark the 4XM3 holes for the rail.
+ 1. Note: The rail 'begins' 40mm from the motor holder. The exact distance is not crucial (See below the Z-Axis arm assembly).
+4. Attaching the Rail:
 a.	Drill the 4 M3 holes.
 b.	Attach the rail using 4XM3 screws with washers and nuts from the back
 c.	Place the block bearing
@@ -164,4 +168,3 @@ d.	Turn the two nuts in opposite directions to prevent movement of the arm and p
 e.	Cut a Delrin sheet according to the dimensions of your beaker. Make some holes in It to let the resin easily drain through them.
 f.	Push the cut Delrin sheet to the gap in the plate holder.
 9.	Whenever printing put the male into the female parts as shown in picture ArmAssembled.jpg
-
