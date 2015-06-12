@@ -64,6 +64,7 @@ Iris holding ring
 # Assembly Steps
 
 ## Y Axis
+See ![](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Y-Axis.jpg.JPG)
 1. Start with making the two holes in the case top as shown in Andy’s instructions here: http://cdn.instructables.com/FZ6/IP6O/GUVTQY2J/FZ6IP6OGUVTQY2J.LARGE.jpg
 1. Attach A stepper motor to the "Y Motor Holder" using 4XM3 screws and washers. I used a 15mm screws with the printed motor mount.
 1. Attach the ACME threaded rod to the motor using a coupler.  I used a 250mm rod. Do NOT over tighten the coupler’s screws holding the ACME rod. This will cause the rod and motor shaft not to be on a straight line. I have spent too much time I am willing to admit, and gone through several X Axis designs till I figured out this was the reason why the laser light would not go in a straight line. The only comfort I found was in the words: “experience is cheap at any price” –Jerome K. Jerome, Three Men in a Boat.
