@@ -1,5 +1,5 @@
 # Rafi – A Stereolithography Printer with RepRap Printed Parts
-
+![Rafi drawn on Shrinky Dinky](https://github.com/github/eranr/rafi/blob/master/images/rafi.JPG)
 ## Introduction
 
 Rafi is a 3D stereolithography printer heavily based on Andy Rawson’s (A.K.A RobHopeless) Cartesian stereolithography printer (http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/). The major difference is the usage of PLA printed parts instead of the aluminum parts that are used in the original design. While at it I tried to somewhat improve the design here and there.
