@@ -132,15 +132,17 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
 
 1. Assembling the Box, making sure there are 90 degrees between the case floor and the rear wall of the case.  See below figures.
  1. Start by attaching the feet to the floor.
+![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png)
  1. Attach the rear wall to the floor using four 4X50 screws.
+![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-b.png)
  1. Attach the left and right walls to the floor, again using four 4X50 screws.
+![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-c.png)
  1. Now, attach the left and right walls to the rear wall making sure that there is a right angle between the floor and rear walls. I used the following procedure:
   1. Screw one screw in the left wall and another in the right wall so that they just appear through the walls (e.g. screw them as deep as the wall width plus 1 mm)
+![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-d1.png)
   1. Use a square to adjust the exact point where the screw will get into the rear wall keeping a right angle between the wall and the floor. Start with one side and follow the same procedure on the other.
-  1. Add 3-4 screws in each side.
-![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png =50X50)
-<img src="https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-a.png" alt="Box Assembly 1" style="width:50;height:50">
-
+![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-d2.png)
+ 1. Add 3-4 screws in each side.
 1. Mark the holes for the rail. Place the case on the rear wall. Assemble the z-Axis as follows:
  1. Attach the flange to the ACME threaded rod mount in the Z-Bracket using 4X M3 screws. See picture Z-BracketAttachement.jpg
  1. Use 2X25mm M5 screws and washers to attach the Z-Bracket to the 15mm Bearing Block, 2 Bolt Flange.
