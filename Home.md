@@ -96,3 +96,26 @@ The pictures below show the disassembled and assembled laser module holder.
 5. Push the printed holding ring over it.
 
 ## X-Axis
+1. Attach the third rail to the main beam as shown in the picture below using 4X M3 screws nuts and washers. The picture shows the two outer M3 holes free. The original intention was to leave those free for later to the end switch holders. Experience shows, however, that it is better not to screw the end switch at all. More on this below. Bottom line, use 4 screws at this point.
+![X Axis Rail](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisRail.jpg.JPG)
+
+2. Re-attach the main beam to the flanges as you did in the previous step. Only this time leave two of the M5 holes free as shown in the picture  below 
+![X Axis Beam Attached](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisBeamAttached.jpg.JPG)
+
+3. Attach the printed “X Motor Holder” to the left part of the main beam using 4 X M5 screws. Note that the two inner screws will go through one of the Y-Axis bearing block and so they do not require nuts and washers. The two outer screws are attached to the printed part only. See below picture
+![X Motor Holder](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-MotorHolder.jpg.JPG)
+
+4. Attach the X motor (with the coupler on) to its holder using 4X M3 screws and washers. See above picture. 
+5. Slide a 2 bolt flange bearing block through the rail.
+6. Place two bottom pieces of end stop switches as shown below. Again, I advise against screwing them to the rail (as opposed to what the picture shows).
+![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisEndStops.jpg.JPG)
+
+7.Attach the printed “X Rod End” to the right part of the main beam using 2X M4 screws. There are two holes made in the part for the screwdriver to get to the M4 holes at the bottom of the part.
+8. Attach the laser module holder using 2X M5 screws. See below pictures
+![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserModuleAttachmentSide.jpg.JPG)
+![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserModuleAttachmentTop.jpg.JPG)
+
+9. Put the switches and switches top mounts as described above.
+10. Slide the two smooth rods through their designated holes in the “X Rod End” part, through the linear bearings all the way to the “X Motor Holder”. Make sure the laser module slides smoothly all the way on both directions.
+11. Put the Acme threaded rod through the square nut and screw it all the way into the coupler. Gently strengthen the set screws of the coupler. See below picture:
+![X Axis Endstops](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisRods.jpg.JPG)
