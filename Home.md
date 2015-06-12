@@ -164,12 +164,12 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
  1. Attach a coupler to the Z motor, slide the third ACME threaded rod through the leadnuts square flange, and strengthen the coupler set screws over it.
  1. Put the end stop switches on the rail as done in previous steps.
 1. Attaching the female Z lifting are. See below picture:
-![Female Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-FemaleArmAsemble.jpg.JPG)
+![Female Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/FemaleArmAsemble.jpg.JPG)
 Z-Axis arm assembly
  1. Slide a 150mm M6 threaded rod through the designated hole in the female Z lifting arm.
  1. Using 2 M6 and 3 washers attach the lifting arm to the Z bracket.
 8. Attaching the male Z lifting arm. See below picture:
-![Male Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-MaleArmAsemble.jpg):
+![Male Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/ArmAsembled.jpg):
  1. Slide a 150mm M6 threaded rod through the designated hole in the male Z lifting arm.
  1. Put two M6 nuts through one end of the rod
  1. Screw the printed “Z plate holder” through that end to that the rod will not go out through its bottom.
@@ -184,4 +184,4 @@ I have pretty much followed steps 7-10 in Andy’s instructions. Note that by no
 * Step 8: Soldering the laser driver board: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step8/Laser-Driver-Board/ 
  The laser circuit seem to have the following mistake: The laser ground switched by the relay needs to be 'switched' to the 9V power ground. That is - whenever the TIP 120 transistor gives a signal, the relay coil is 'activated' and the laser ground needs to be connected to the 9V ground. Now, in the circuit picture (http://www.instructables.com/file/FM2ZZMKGUS75E0A), the 9V ground is connected to the lower right leg of the relay (when looking from above), which according to the relay spec is indeed the leg that is 'switched' when the coil is 'activated'. In the Fritzing diagram (http://www.instructables.com/file/F397WFEGUWHGP1N), however, the 9V ground is connected to the lower left leg of the relay. The attached overall Fritzing diagram has it right.
 * Step 9: Limit Switches: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step8/Laser-Driver-Board/ 
-* Step 10: Wire it all up: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step10/Wire-it-all-up/ Refer to the updated Fritzing diagram here: [https://github.com/eranr/rafi/blob/master/Wire-it-all-up.fzz]
+* Step 10: Wire it all up: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step10/Wire-it-all-up/ Refer to the updated Fritzing diagram here: https://github.com/eranr/rafi/blob/master/Wire-it-all-up.fzz
