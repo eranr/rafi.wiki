@@ -72,12 +72,12 @@ Iris holding ring
 1. Assemble the main beam of the X axis by attach the left, center and right beam printed parts using 4X M4 screws, washers and nuts. See picture X-AxisMainBeam.jpg.
 1. The purpose of the next steps is to screw the Y axis rails and the “Y Motor Holder” to the top of the case. To do this so that the rails are in parallel, we temporarily attach the X Axis main beam to the flanges as follows:
 
-11. Put the 15mm Bearing Block those with the 4 Bolt Flange through two of the rails
-11. Attach the main beam to both flanges using 8XM5 screws
-11. Use 4XM4 screws to attach the main beam to the printed “Y ACME Flange mount”
-11. You now have the Y motor attached to the ACME rod, which in turn is attached to the bearing blocks. This should look like this picture from Andy’s instructions: http://cdn.instructables.com/F8Z/XLF6/GUVU8OVO/F8ZXLF6GUVU8OVO.LARGE.jpg
-11. Now, place the motor in its designated hole in the case top, so that the rails are parallel to each other, and mark where to drill holes for the rails (4 holes for each rails), for the “Y Motor holder”, “Y Motor support”, and “Y Rod end”. At this point you can disassemble the main beam from the bearing blocks and the “Y ACME Flange mount”.
-11. Drill the 8 holes for M3 screws and attach the rails to the case top using 8XM3 screws nuts and washers.
-11. Screw the “Y Motor holder”, the “Y Motor support”, and “Y Rod end” using wood screws.
+ 1. Put the 15mm Bearing Block those with the 4 Bolt Flange through two of the rails
+ 1. Attach the main beam to both flanges using 8XM5 screws
+ 1. Use 4XM4 screws to attach the main beam to the printed “Y ACME Flange mount”
+ 1. You now have the Y motor attached to the ACME rod, which in turn is attached to the bearing blocks. This should look like this picture from Andy’s instructions: http://cdn.instructables.com/F8Z/XLF6/GUVU8OVO/F8ZXLF6GUVU8OVO.LARGE.jpg
+ 1. Now, place the motor in its designated hole in the case top, so that the rails are parallel to each other, and mark where to drill holes for the rails (4 holes for each rails), for the “Y Motor holder”, “Y Motor support”, and “Y Rod end”. At this point you can disassemble the main beam from the bearing blocks and the “Y ACME Flange mount”.
+ 1. Drill the 8 holes for M3 screws and attach the rails to the case top using 8XM3 screws nuts and washers.
+ 1. Screw the “Y Motor holder”, the “Y Motor support”, and “Y Rod end” using wood screws.
 
 1.	Mount the end stop switches as shown in picture Y-Axis.jpg. Note that the printed switch mount pop piece has two small pins. These pins are not centered. Place the piece so that the pins are to your right. Put the switch holes through the Switch mount top pins so that the switch lever is to your right as well. Use two M3 screws to attach the switch mount top piece to the bottom one. The bottom piece has a hole to mount it to the rail. I suggest, however, not to do that and let the pressure hold the switch mounts in place. This way their location can be adjusted according to print area you end up with.
