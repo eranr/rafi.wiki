@@ -87,7 +87,7 @@ Iris holding ring
 ## Laser Module Holder
 The pictures below show the disassembled and assembled laser module holder.
 ![disassembled laser module](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserHolderParts.jpg.JPG)
-![assembled laser module](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserHolderAssembled.jpg.JPG
+![assembled laser module](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserHolderAssembled.jpg.JPG)
 
 1. Start with pushing the Acme Square Nut to the square hole at the bottom of the holder. Make sure it can move up and down within it. You may need to gently file the inner sides.
 2. Push the LM8UU linear bearings through their designated holes. This may require to use some force. File the hole gently so as not to use too much force.
