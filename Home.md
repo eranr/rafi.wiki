@@ -42,4 +42,4 @@ The instructions given below refer to Andy’s and so it is best to look at both
  
 ### Laser Module and Iris Parts
 * ![Laser module holder](https://github.com/eranr/rafi/blob/master/Laser-Module/Laser%20Module%20Holder.png) 
-* ![Iris holding ring](https://github.com/eranr/rafi/blob/master/Laser-Module/Iris%20Holding%20Ring.png 
+* ![Iris holding ring](https://github.com/eranr/rafi/blob/master/Laser-Module/Iris%20Holding%20Ring.png)
