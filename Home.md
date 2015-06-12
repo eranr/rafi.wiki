@@ -15,9 +15,9 @@ The instructions given below refer to Andy’s and so it is best to look at both
 
 ### General Printed Parts
 
-* ![4 X printed legs for the case.](https://github.com/eranr/rafi/blob/master/images/general_parts/Leg.JPG)
-* ![Top switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/images/general_parts/Switch Mount Top.JPG)
-* ![Bottom switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/images/general_parts/Switch Mount Bottom.JPG)
+* ![4 X printed legs for the case.](https://github.com/eranr/rafi/blob/master/images/Leg.JPG)
+* ![Top switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/images/Switch Mount Top.JPG)
+* ![Bottom switch mount. 6 of each.](https://github.com/eranr/rafi/blob/master/images/Switch Mount Bottom.JPG)
 
 ### X-Axis Parts
 * ![Main beam left part] (https://github.com/eranr/rafi/blob/master/X-Axis/Main Beam Left.png)
