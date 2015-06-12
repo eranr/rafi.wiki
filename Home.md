@@ -64,7 +64,6 @@ Iris holding ring
 # Assembly Steps
 
 ## Y Axis
-See
 ![Y-Axis](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Y-Axis.jpg.JPG)
 
 1. Start with making the two holes in the case top as shown in Andy’s instructions here: http://cdn.instructables.com/FZ6/IP6O/GUVTQY2J/FZ6IP6OGUVTQY2J.LARGE.jpg
@@ -83,4 +82,17 @@ See
  1. Drill the 8 holes for M3 screws and attach the rails to the case top using 8XM3 screws nuts and washers.
  1. Screw the “Y Motor holder”, the “Y Motor support”, and “Y Rod end” using wood screws.
 
-1.	Mount the end stop switches as shown in picture Y-Axis.jpg. Note that the printed switch mount pop piece has two small pins. These pins are not centered. Place the piece so that the pins are to your right. Put the switch holes through the Switch mount top pins so that the switch lever is to your right as well. Use two M3 screws to attach the switch mount top piece to the bottom one. The bottom piece has a hole to mount it to the rail. I suggest, however, not to do that and let the pressure hold the switch mounts in place. This way their location can be adjusted according to print area you end up with.
+1. Mount the end stop switches as shown in picture Y-Axis.jpg. Note that the printed switch mount pop piece has two small pins. These pins are not centered. Place the piece so that the pins are to your right. Put the switch holes through the Switch mount top pins so that the switch lever is to your right as well. Use two M3 screws to attach the switch mount top piece to the bottom one. The bottom piece has a hole to mount it to the rail. I suggest, however, not to do that and let the pressure hold the switch mounts in place. This way their location can be adjusted according to print area you end up with.
+
+## Laser Module Holder
+The pictures below show the disassembled and assembled laser module holder.
+![disassembled laser module](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserHolderParts.jpg.JPG)
+![assembled laser module](https://github.com/eranr/rafi/blob/master/images/assembly-pics/LaserHolderAssembled.jpg.JPG
+
+1. Start with pushing the Acme Square Nut to the square hole at the bottom of the holder. Make sure it can move up and down within it. You may need to gently file the inner sides.
+2. Push the LM8UU linear bearings through their designated holes. This may require to use some force. File the hole gently so as not to use too much force.
+3. Push the laser module into its place while making sure the wires go through their hole undamaged. Do not pull the wires they will easily get torn from the module. You will need to push the module all the way down till it reaches the bottom of its hole.
+4. Put the iris in its place. When doing so make sure the iris is closed.
+5. Push the printed holding ring over it.
+
+## X-Axis
