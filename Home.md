@@ -1,6 +1,6 @@
 # Rafi – A Stereolithography Printer with RepRap Printed Parts
 
-![Rafi drawn on shrinky dinks](https://github.com/github/eranr/rafi/tree/master/images/rafi.JPG)
+![Rafi drawn on shrinky dinks](https://github.com/github/eranr/rafi/tree/master/rafi.JPG)
 
 ## Introduction
 
