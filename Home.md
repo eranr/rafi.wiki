@@ -143,31 +143,46 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
   1. Use a square to adjust the exact point where the screw will get into the rear wall keeping a right angle between the wall and the floor. Start with one side and follow the same procedure on the other.
 ![Box Assembly 1](https://github.com/eranr/rafi/blob/master/images/box-assembly/box%20assembly-d2.png)
  1. Add 3-4 screws in each side.
+
 1. Mark the holes for the rail. Place the case on the rear wall. Assemble the z-Axis as follows:
- 1. Attach the flange to the ACME threaded rod mount in the Z-Bracket using 4X M3 screws. See picture Z-BracketAttachement.jpg
+ 1. Attach the flange to the ACME threaded rod mount in the Z-Bracket using 4X M3 screws. See below picture 
+![Z Bracket Attachement](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-BracketAttachement.jpg.JPG)
  1. Use 2X25mm M5 screws and washers to attach the Z-Bracket to the 15mm Bearing Block, 2 Bolt Flange.
  1. Slide the 15mm Bearing Block on the Rail
- 1. Slide the motor shaft to the coupler and strengthen the coupler’s screws. Picture Z-AxisAssembled.jpg shows the assembled motor, rod and Z-bracket with the rail already attached to the floor.
+ 1. Slide the motor shaft to the coupler and strengthen the coupler’s screws. The below picture shows the assembled motor, rod and Z-bracket with the rail already attached to the floor.
+![Z Axis Assembled](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-Z-AxisAssembled.jpg.JPG)
  1. Hold the rail with one hand while turning the motor shaft so that the Z-bracket will move back and forth. Adjust the rail placement so that the Z-bracket will move freely all the way. Once you are happy with the placement mark the 4XM3 holes for the rail.
- 1. Note: The rail 'begins' 40mm from the motor holder. The exact distance is not crucial (See below the Z-Axis arm assembly).
-4. Attaching the Rail:
-a.	Drill the 4 M3 holes.
-b.	Attach the rail using 4XM3 screws with washers and nuts from the back
-c.	Place the block bearing
-5.	Strengthen the 4 M6 screws holding the motor holder to the case floor.
-6.	Assembling the Z-Axis (See picture Z-AxisAssembled.jpg):
-a.	Put the second 2 bolt flange bearing block through the rail.
-b.	Attach the leadnuts square flange to the printed “Z Bracket” using 4 M3 screws, and screw the bracket to the Z-Axis bearing block.
-c.	Attach a coupler to the Z motor, slide the third ACME threaded rod through the leadnuts square flange, and strengthen the coupler set screws over it.
-d.	Put the end stop switches on the rail as done in previous steps.
-7.	Attaching the female Z lifting are (See picture FemaleArmAsemble.jpg):
-a.	Slide a 150mm M6 threaded rod through the designated hole in the female Z lifting arm.
-b.	Using 2 M6 and 3 washers attach the lifting arm to the Z bracket.
-8.	Attaching the make Z lifting are (See picture MaleArmAsemble.jpg):
-a.	Slide a 150mm M6 threaded rod through the designated hole in the male Z lifting arm.
-b.	Put two M6 nuts through one end of the rod
-c.	Screw the printed “Z plate holder” through that end to that the rod will not go out through its bottom.
-d.	Turn the two nuts in opposite directions to prevent movement of the arm and plate holder with respect to each other.
-e.	Cut a Delrin sheet according to the dimensions of your beaker. Make some holes in It to let the resin easily drain through them.
-f.	Push the cut Delrin sheet to the gap in the plate holder.
-9.	Whenever printing put the male into the female parts as shown in picture ArmAssembled.jpg
+ 1. Note: The rail 'begins' 40mm from the motor holder. The exact distance is not crucial (A below the Z-Axis arm assembly picture).
+1. Attaching the Rail:
+ 1. Drill the 4 M3 holes.
+ 1. Attach the rail using 4XM3 screws with washers and nuts from the back
+ 1. Place the block bearing
+1. Strengthen the 4 M6 screws holding the motor holder to the case floor.
+1. Assembling the Z-Axis (See above picture):
+ 1. Put the second 2 bolt flange bearing block through the rail.
+ 1. Attach the leadnuts square flange to the printed “Z Bracket” using 4 M3 screws, and screw the bracket to the Z-Axis bearing block.
+ 1. Attach a coupler to the Z motor, slide the third ACME threaded rod through the leadnuts square flange, and strengthen the coupler set screws over it.
+ 1. Put the end stop switches on the rail as done in previous steps.
+1. Attaching the female Z lifting are. See below picture:
+![Female Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-FemaleArmAsemble.jpg.JPG)
+Z-Axis arm assembly
+ 1. Slide a 150mm M6 threaded rod through the designated hole in the female Z lifting arm.
+ 1. Using 2 M6 and 3 washers attach the lifting arm to the Z bracket.
+8. Attaching the male Z lifting arm. See below picture:
+![Male Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-
+ MaleArmAsemble.jpg):
+ 1. Slide a 150mm M6 threaded rod through the designated hole in the male Z lifting arm.
+ 1. Put two M6 nuts through one end of the rod
+ 1. Screw the printed “Z plate holder” through that end to that the rod will not go out through its bottom.
+ 1. Turn the two nuts in opposite directions to prevent movement of the arm and plate holder with respect to each other.
+ 1. Cut a Delrin sheet according to the dimensions of your beaker. Make some holes in It to let the resin easily drain through them.
+ 1. Push the cut Delrin sheet to the gap in the plate holder.
+9. Whenever printing put the male into the female parts as shown in the picture above.
+
+# Wiring and Electronics
+I have pretty much followed steps 7-10 in Andy’s instructions. Note that by now you already have the limit switches tacked in place.
+* Step 7: Soldering the stepper driver board: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step7/Stepper-Driver-Board/
+* Step 8: Soldering the laser driver board: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step8/Laser-Driver-Board/ 
+ The laser circuit seem to have the following mistake: The laser ground switched by the relay needs to be 'switched' to the 9V power ground. That is - whenever the TIP 120 transistor gives a signal, the relay coil is 'activated' and the laser ground needs to be connected to the 9V ground. Now, in the circuit picture (http://www.instructables.com/file/FM2ZZMKGUS75E0A), the 9V ground is connected to the lower right leg of the relay (when looking from above), which according to the relay spec is indeed the leg that is 'switched' when the coil is 'activated'. In the Fritzing diagram (http://www.instructables.com/file/F397WFEGUWHGP1N), however, the 9V ground is connected to the lower left leg of the relay. The attached overall Fritzing diagram has it right.
+ * Step 9: Limit Switches: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step8/Laser-Driver-Board/ 
+* Step 10: Wire it all up: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step10/Wire-it-all-up/ Refer to the updated Fritzing diagram here: [https://github.com/eranr/rafi/blob/master/Wire-it-all-up.fzz]
