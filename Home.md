@@ -3,7 +3,7 @@
 ![Rafi drawn on shrinky dinks](https://github.com/eranr/rafi/blob/master/Rafi.JPG)
 Rafi drawn on shrinky dinks courtesy of my daughter 
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YCVeY33A_MI" target="_blank"><img src="https://github.com/eranr/rafi/blob/master/cat.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YCVeY33A_MI" target="_blank"><img src="https://github.com/eranr/rafi/blob/master/images/cat.jpg" 
 alt="Rafi prints a cat" width="240" height="180" border="10" /></a>
 ## Introduction
 
