@@ -74,7 +74,8 @@ Iris holding ring
 1. Start with making the two openings in the case top as shown in Andy’s instructions here: http://cdn.instructables.com/FZ6/IP6O/GUVTQY2J/FZ6IP6OGUVTQY2J.LARGE.jpg
 2. Attach a stepper motor to the "Y Motor Holder" using 4XM3 screws and washers. I used a 15mm screws with the printed motor mount.
 3. Attach the ACME threaded rod to the motor using a coupler.  I used a 250mm rod. Do NOT over tighten the coupler’s screws holding the ACME rod. This will cause the rod and motor shaft not to be in a straight line. I have spent too much time I am willing to admit, and gone through several X Axis designs till I figured out this was the reason why the laser light would not go in a straight line. The only comfort I found was in the words: “experience is cheap at any price” –Jerome K. Jerome, Three Men in a Boat.
-4. Attach the leadnuts Square flange to the printed “Y ACME flange mount” using 4 M3 screws (see picture Y-AxisFlangeMount.jpg), and put the rod through the flange.
+4. Attach the leadnuts Square flange to the printed “Y ACME flange mount” using 4 M3 screws (see picture below), and put the rod through the flange.
+![X Axis Flange Mount](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Y-AxisFlangeMount.jpg.JPG)
 5. Put a 696 bearing through the hole of the printed “Y Rod end” part, and put the 250mm ACME rod end through the bearing.
 6. Assemble the main beam of the X axis by attach the left, center and right beam printed parts using 4X M4 screws, washers and nuts. See picture  below:
 ![X-Axis main beam](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisMainBeam.jpg.JPG)
@@ -88,7 +89,7 @@ Iris holding ring
  6. Drill the 8 holes for M3 screws and attach the rails to the case top using 8XM3 screws nuts and washers.
  7. Screw the “Y Motor holder”, the “Y Motor support”, and “Y Rod end” using wood screws.
 
-8. Mount the end stop switches as shown in picture Y-Axis.jpg. Note that the printed switch mount pop piece has two small pins. These pins are not centered. Place the piece so that the pins are to your right. Put the switch holes through the Switch mount top pins so that the switch lever is to your right as well. Use two M3 screws to attach the switch mount top piece to the bottom one. The bottom piece has a hole to mount it to the rail. I suggest, however, not to do that and let the pressure hold the switch mounts in place. This way their location can be adjusted according to print area you end up with.
+8. Mount the end stop switches as shown in the picture at the top of this section. Note that the printed switch mount pop piece has two small pins. These pins are not centered. Place the piece so that the pins are to your right. Put the switch holes through the Switch mount top pins so that the switch lever is to your right as well. Use two M3 screws to attach the switch mount top piece to the bottom one. The bottom piece has a hole to mount it to the rail. I suggest, however, not to do that and let the pressure hold the switch mounts in place. This way their location can be adjusted according to print area you end up with.
 
 ## Laser Module Holder
 The pictures below show the disassembled and assembled laser module holder.
