@@ -1,7 +1,10 @@
 # Rafi – A Stereolithography Printer with RepRap Printed Parts
 
 ![Rafi drawn on shrinky dinks](https://github.com/eranr/rafi/blob/master/Rafi.JPG)
+Rafi drawn on shrinky dinks courtesy of my daughter 
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=YCVeY33A_MI" target="_blank"><img src="https://github.com/eranr/rafi/blob/master/cat.jpg" 
+alt="Rafi prints a cat" width="240" height="180" border="10" /></a>
 ## Introduction
 
 Rafi is a 3D stereolithography printer heavily based on Andy Rawson’s (A.K.A RobHopeless) Cartesian stereolithography printer (http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/). The major difference is the usage of PLA printed parts instead of the aluminum parts that are used in the original design. While at it I tried to somewhat improve the design here and there.
@@ -185,3 +188,31 @@ I have pretty much followed steps 7-10 in Andy’s instructions. Note that by no
  The laser circuit seem to have the following mistake: The laser ground switched by the relay needs to be 'switched' to the 9V power ground. That is - whenever the TIP 120 transistor gives a signal, the relay coil is 'activated' and the laser ground needs to be connected to the 9V ground. Now, in the circuit picture (http://www.instructables.com/file/FM2ZZMKGUS75E0A), the 9V ground is connected to the lower right leg of the relay (when looking from above), which according to the relay spec is indeed the leg that is 'switched' when the coil is 'activated'. In the Fritzing diagram (http://www.instructables.com/file/F397WFEGUWHGP1N), however, the 9V ground is connected to the lower left leg of the relay. The attached overall Fritzing diagram has it right.
 * Step 9: Limit Switches: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step8/Laser-Driver-Board/ 
 * Step 10: Wire it all up: http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/step10/Wire-it-all-up/ Refer to the updated Fritzing diagram here: https://github.com/eranr/rafi/blob/master/Wire-it-all-up.fzz
+
+# Software Setup
+Again, I have pretty much followed Andy’s instructions.  Note that the link in Andy’s instructions points to version 0040 of ReplicatorG. The problem with this version is that the valve control is no longer supported in the UI. The valve control allows you to manually turn the laser module on and off from ReplicatorG’s manual control. This is necessary when adjusting the laser module lens and Iris.
+To get around the problem, either use an older version (not sure which one) or build the app from source using the changes in the diff file https://github.com/eranr/rafi/blob/master/valve_diff.txt
+You will basically need to:
+ 1. Clone the git repo https://github.com/makerbot/ReplicatorG
+ 2.Checkout branch rep40_fixes_wdc
+ 3. Apply changes to src/replicatorg/app/ui/controlpanel/ExtruderPanel.java  as shown in the attached diff file valve_diff.txt file
+ 4. Build the application as described here: http://replicat.org/building-from-source
+
+Another problem I had was with the firmware definition of steps. The code given in Andy’s instructions seem to be wrong. For half a step for all motors you need:
+
+`float axis_steps_per_unit[] = {251.971678, 251.971678, 251.971678,700}; //Half Step`
+
+and for full steps on all motors (simply following Andy’s calculation explanation):
+
+`float axis_steps_per_unit[] = {125.984252, 125.429921, 125.429921,700}; //Full step`
+
+Here is how to set the steps when doing the wiring of the drivers (taken from http://www.schmalzhaus.com/EasyDriver/). 
+
+| MS1  | MS2  |     Resolution      |
+|------|------|---------------------|
+| low  | low  | Full Step (2 phase) |
+| high | low  | Half step           |
+| low  | high | Quarter step        |
+| high | high | Eight step          |
+
+Note that while the wiring diagram shows ‘jumpers’ allowing adjusting the steps, the pictures show a wired circuit where the drivers are actually set for 1/8 step.
