@@ -150,7 +150,7 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
  1. Use 2X25mm M5 screws and washers to attach the Z-Bracket to the 15mm Bearing Block, 2 Bolt Flange.
  1. Slide the 15mm Bearing Block on the Rail
  1. Slide the motor shaft to the coupler and strengthen the coupler’s screws. The below picture shows the assembled motor, rod and Z-bracket with the rail already attached to the floor.
-![Z Axis Assembled](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-Z-AxisAssembled.jpg.JPG)
+![Z Axis Assembled](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Z-AxisAssembled.jpg.JPG)
  1. Hold the rail with one hand while turning the motor shaft so that the Z-bracket will move back and forth. Adjust the rail placement so that the Z-bracket will move freely all the way. Once you are happy with the placement mark the 4XM3 holes for the rail.
  1. Note: The rail 'begins' 40mm from the motor holder. The exact distance is not crucial (A below the Z-Axis arm assembly picture).
 1. Attaching the Rail:
@@ -168,8 +168,8 @@ I have found the z-Axis assembly somewhat tricky, mainly due to the need to keep
 Z-Axis arm assembly
  1. Slide a 150mm M6 threaded rod through the designated hole in the female Z lifting arm.
  1. Using 2 M6 and 3 washers attach the lifting arm to the Z bracket.
-8. Attaching the male Z lifting arm. See below picture:
-![Male Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/ArmAsembled.jpg):
+1. Attaching the male Z lifting arm. See below picture:
+![Male Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/ArmAssembled.jpg):
  1. Slide a 150mm M6 threaded rod through the designated hole in the male Z lifting arm.
  1. Put two M6 nuts through one end of the rod
  1. Screw the printed “Z plate holder” through that end to that the rod will not go out through its bottom.
