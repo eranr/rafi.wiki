@@ -9,7 +9,7 @@ Rafi prints a cat (click to see time-lapse)
 
 ## Introduction
 
-Rafi is a 3D stereolithography printer heavily based on Andy Rawson’s (A.K.A RobHopeless) Cartesian stereolithography printer (http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/). The major difference is the usage of PLA printed parts instead of the aluminium parts are used in the original design. While at it I tried to somewhat improve the design here and there.
+Rafi is a stereolithography 3D printer heavily based on Andy Rawson’s (A.K.A RobHopeless) Cartesian stereolithography printer (http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/). The major difference is the usage of PLA printed parts instead of the aluminium parts are used in the original design. While at it I tried to somewhat improve the design here and there.
 
 As with the original design I have used plywood for the case, and am using the exact same electronics (although I have had better experience with Nema motors and Pololu based stepper drivers).
 The instructions given below refer to Andy’s and so it is best to look at both if you are aiming at actually building one.
