@@ -9,12 +9,12 @@ Rafi prints a cat (click to see time-lapse)
 
 ## Introduction
 
-Rafi is a 3D stereolithography printer heavily based on Andy Rawson’s (A.K.A RobHopeless) Cartesian stereolithography printer (http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/). The major difference is the usage of PLA printed parts instead of the aluminum parts that are used in the original design. While at it I tried to somewhat improve the design here and there.
+Rafi is a 3D stereolithography printer heavily based on Andy Rawson’s (A.K.A RobHopeless) Cartesian stereolithography printer (http://www.instructables.com/id/Build-a-Laser-3D-Printer-Stereolithography-at-Ho/). The major difference is the usage of PLA printed parts instead of the aluminium parts are used in the original design. While at it I tried to somewhat improve the design here and there.
 
 As with the original design I have used plywood for the case, and am using the exact same electronics (although I have had better experience with Nema motors and Pololu based stepper drivers).
-The instructions given below refer to Andy’s and so it is best to look at both set of instructions if you are aiming at actually building one.
+The instructions given below refer to Andy’s and so it is best to look at both if you are aiming at actually building one.
 
-**A word of caution**: Other than being careful when dealing with the laser operate the printer in a HIGHLY ventilated room, the resin is an industrial stuff whose fumes you do not want to inhale. I would be happy to hear about more home friendly materials that can be used.
+**A word of caution**: Other than being careful when dealing with the laser, operate the printer in a HIGHLY ventilated room, the resin is an industrial stuff whose fumes you do not want to inhale. I would be happy to hear about more home friendly materials that can be used.
 
 ## Parts
 
@@ -46,7 +46,7 @@ Y motor holder
 ![Y motor support](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Motor%20Support.png)
 Y motor support
 ![Y rod end](https://github.com/eranr/rafi/blob/master/Y-Axis/Y%20Rod%20End.png)
-Y rod end 
+Y rod end
 
 ### Z-Axis Parts
 ![Z motor holder](https://github.com/eranr/rafi/blob/master/Z-Axis/Z%20Motor%20Holder.png)
@@ -71,12 +71,13 @@ Iris holding ring
 ## Y Axis
 ![Y-Axis](https://github.com/eranr/rafi/blob/master/images/assembly-pics/Y-Axis.jpg.JPG)
 
-1. Start with making the two holes in the case top as shown in Andy’s instructions here: http://cdn.instructables.com/FZ6/IP6O/GUVTQY2J/FZ6IP6OGUVTQY2J.LARGE.jpg
-2. Attach A stepper motor to the "Y Motor Holder" using 4XM3 screws and washers. I used a 15mm screws with the printed motor mount.
-3. Attach the ACME threaded rod to the motor using a coupler.  I used a 250mm rod. Do NOT over tighten the coupler’s screws holding the ACME rod. This will cause the rod and motor shaft not to be on a straight line. I have spent too much time I am willing to admit, and gone through several X Axis designs till I figured out this was the reason why the laser light would not go in a straight line. The only comfort I found was in the words: “experience is cheap at any price” –Jerome K. Jerome, Three Men in a Boat.
+1. Start with making the two openings in the case top as shown in Andy’s instructions here: http://cdn.instructables.com/FZ6/IP6O/GUVTQY2J/FZ6IP6OGUVTQY2J.LARGE.jpg
+2. Attach a stepper motor to the "Y Motor Holder" using 4XM3 screws and washers. I used a 15mm screws with the printed motor mount.
+3. Attach the ACME threaded rod to the motor using a coupler.  I used a 250mm rod. Do NOT over tighten the coupler’s screws holding the ACME rod. This will cause the rod and motor shaft not to be in a straight line. I have spent too much time I am willing to admit, and gone through several X Axis designs till I figured out this was the reason why the laser light would not go in a straight line. The only comfort I found was in the words: “experience is cheap at any price” –Jerome K. Jerome, Three Men in a Boat.
 4. Attach the leadnuts Square flange to the printed “Y ACME flange mount” using 4 M3 screws (see picture Y-AxisFlangeMount.jpg), and put the rod through the flange.
 5. Put a 696 bearing through the hole of the printed “Y Rod end” part, and put the 250mm ACME rod end through the bearing.
-6. Assemble the main beam of the X axis by attach the left, center and right beam printed parts using 4X M4 screws, washers and nuts. See picture X-AxisMainBeam.jpg.
+6. Assemble the main beam of the X axis by attach the left, center and right beam printed parts using 4X M4 screws, washers and nuts. See picture  below:
+![X-Axis main beam](https://github.com/eranr/rafi/blob/master/images/assembly-pics/X-AxisMainBeam.jpg.JPG)
 7. The purpose of the next steps is to screw the Y axis rails and the “Y Motor Holder” to the top of the case. To do this so that the rails are in parallel, we temporarily attach the X Axis main beam to the flanges as follows:
 
  1. Put the 15mm Bearing Block those with the 4 Bolt Flange through two of the rails
