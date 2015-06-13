@@ -169,7 +169,7 @@ Z-Axis arm assembly
  1. Slide a 150mm M6 threaded rod through the designated hole in the female Z lifting arm.
  1. Using 2 M6 and 3 washers attach the lifting arm to the Z bracket.
 1. Attaching the male Z lifting arm. See below picture:
-![Male Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/ArmAssembled.jpg):
+![Male Arm Assemble](https://github.com/eranr/rafi/blob/master/images/assembly-pics/ArmAssembled.jpg.JPG)
  1. Slide a 150mm M6 threaded rod through the designated hole in the male Z lifting arm.
  1. Put two M6 nuts through one end of the rod
  1. Screw the printed “Z plate holder” through that end to that the rod will not go out through its bottom.
